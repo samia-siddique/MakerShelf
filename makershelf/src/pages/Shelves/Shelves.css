@@ -1,0 +1,161 @@
+.shelves {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 25px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.shelves h2 {
+  font-family: "Forum", serif;
+  font-size: 3rem;
+  margin-bottom: 60px;
+  font-weight: 400;
+  color: #1a1816;
+}
+.shelves-list {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 55px;
+}
+
+.shelf-unit {
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.shelf-books {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 30px;
+  padding: 0 28px;
+}
+
+.shelf-plank {
+  width: 100%;
+  height: 18px;
+  background-color: #e6dccb;
+  border: 1.5px solid #9e9589;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.book-card {
+  position: relative;
+  width: 195px;
+  height: 255px;
+  flex-shrink: 0;
+  border-radius: 6px 14px 14px 6px;
+  padding: 20px 20px 22px 26px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fffdf8;
+  border: 1.5px solid #2b2927;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  overflow: hidden;
+}
+
+.book-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 10px;
+  background-color: rgba(0, 0, 0, 0.14);
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.book-card:not(.is-soon):hover {
+  transform: translateY(-12px);
+}
+
+.book-card.is-soon {
+  height: 235px;
+  opacity: 0.72;
+  border: 1.5px dashed rgba(43, 41, 39, 0.55);
+  cursor: default;
+}
+
+.book-tag {
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.book-body h3 {
+  font-family: "Forum", serif;
+  font-size: 1.5rem;
+  line-height: 1.15;
+  margin: 0 0 10px 0;
+  font-weight: 400;
+}
+
+.book-body p {
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.book-card.terracotta {
+  background-color: #b85d3b;
+}
+
+.book-card.sage {
+  background-color: #7c9378;
+}
+
+.book-card.sky {
+  background-color: #728fa8;
+}
+
+.book-card.cream {
+  background-color: #ece3d2;
+  color: #1a1816;
+}
+
+.book-card.ochre {
+  background-color: #c69c53;
+}
+
+.shelf-plank {
+  width: 100%;
+  height: 18px;
+  background-color: #e6dccb;
+  border: 1.5px solid #9e9589;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .shelf-books {
+    gap: 16px;
+    padding: 0 10px;
+  }
+
+  .book-card {
+    width: 165px;
+    height: 230px;
+    padding: 16px 16px 18px 22px;
+  }
+
+  .book-card.is-soon {
+    height: 215px;
+  }
+}

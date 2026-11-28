@@ -1,0 +1,86 @@
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 90px;
+  max-width: 1200px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 40px 25px;
+  box-sizing: border-box; 
+  border-top: 1px solid rgba(26, 24, 22, 0.14);
+  border-bottom: 1px solid rgba(26, 24, 22, 0.14);
+}
+
+
+.about-right {
+  flex: 1;
+  width: 60%;
+}
+
+.about-left{
+  flex: 1;
+  width: 40%;
+}
+
+.about-right h3 {
+  font-family: "Forum", serif;
+  font-size: 3rem;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  color: #1a1816;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.about-right p {
+  color: #4a453e;
+  margin: 15px auto 0;
+  font-size: 17px;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+
+.about-left ul {
+  position: relative;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+  padding: 14px 36px 22px 64px;
+   max-width: 440px; 
+  margin: 0 auto; 
+  border: 0.5px solid rgba(26, 24, 22, 0.14);
+  background-color: #fffdf8;
+  background-origin: content-box;
+  background-image: repeating-linear-gradient(
+    transparent 0 35px,
+    rgba(26, 24, 22, 0.14) 35px 36px
+  );
+  box-shadow: 0 8px 24px rgba(26, 24, 22, 0.04);
+}
+
+.about-left li {
+  line-height: 21px;
+  text-decoration: line-through;
+  text-decoration-color: #b85d38;
+  text-decoration-thickness: 1.5px;
+  color: #4a453e;
+}
+
+.about-left li.one {
+    text-decoration: none;
+    color: #1a1816;
+    font-family: "Forum", serif;
+    font-size: 1.5rem;
+}
+
+.about-left ul::before {
+  content: "";
+  position: absolute;
+  left: 44px;
+  top: 0;
+  bottom: 0;
+  border-left: 1.5px solid #b85d38;
+  opacity: 0.7;
+}
